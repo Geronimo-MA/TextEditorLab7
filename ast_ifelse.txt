@@ -1,0 +1,31 @@
+[0;1;32mTranslationUnitDecl[0m[0;33m 0x650f48c05fe8[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m
+[0;34m|-[0m[0;1;32mTypedefDecl[0m[0;33m 0x650f48c06bc0[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m implicit[0;1;36m __int128_t[0m [0;32m'__int128'[0m
+[0;34m| `-[0m[0;32mBuiltinType[0m[0;33m 0x650f48c065b0[0m [0;32m'__int128'[0m
+[0;34m|-[0m[0;1;32mTypedefDecl[0m[0;33m 0x650f48c06c30[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m implicit[0;1;36m __uint128_t[0m [0;32m'unsigned __int128'[0m
+[0;34m| `-[0m[0;32mBuiltinType[0m[0;33m 0x650f48c065d0[0m [0;32m'unsigned __int128'[0m
+[0;34m|-[0m[0;1;32mTypedefDecl[0m[0;33m 0x650f48c06f40[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m implicit[0;1;36m __NSConstantString[0m [0;32m'struct __NSConstantString_tag'[0m
+[0;34m| `-[0m[0;32mRecordType[0m[0;33m 0x650f48c06d10[0m [0;32m'struct __NSConstantString_tag'[0m
+[0;34m|   `-[0m[0;1;32mRecord[0m[0;33m 0x650f48c06c88[0m[0;1;36m '__NSConstantString_tag'[0m
+[0;34m|-[0m[0;1;32mTypedefDecl[0m[0;33m 0x650f48c06868[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m implicit[0;1;36m __builtin_ms_va_list[0m [0;32m'char *'[0m
+[0;34m| `-[0m[0;32mPointerType[0m[0;33m 0x650f48c06820[0m [0;32m'char *'[0m
+[0;34m|   `-[0m[0;32mBuiltinType[0m[0;33m 0x650f48c06090[0m [0;32m'char'[0m
+[0;34m|-[0m[0;1;32mTypedefDecl[0m[0;33m 0x650f48c06b50[0m <[0;33m<invalid sloc>[0m> [0;33m<invalid sloc>[0m implicit[0;1;36m __builtin_va_list[0m [0;32m'struct __va_list_tag[1]'[0m
+[0;34m| `-[0m[0;32mConstantArrayType[0m[0;33m 0x650f48c06b00[0m [0;32m'struct __va_list_tag[1]'[0m 1 
+[0;34m|   `-[0m[0;32mRecordType[0m[0;33m 0x650f48c06940[0m [0;32m'struct __va_list_tag'[0m
+[0;34m|     `-[0m[0;1;32mRecord[0m[0;33m 0x650f48c068c0[0m[0;1;36m '__va_list_tag'[0m
+[0;34m`-[0m[0;1;32mFunctionDecl[0m[0;33m 0x650f48c6d358[0m <[0;33mifelse.c:1:1[0m, [0;33mline:6:1[0m> [0;33mline:1:5[0m[0;1;36m max_if[0m [0;32m'int (int, int)'[0m
+[0;34m  |-[0m[0;1;32mParmVarDecl[0m[0;33m 0x650f48c6d1f0[0m <[0;33mcol:12[0m, [0;33mcol:16[0m> [0;33mcol:16[0m used[0;1;36m a[0m [0;32m'int'[0m
+[0;34m  |-[0m[0;1;32mParmVarDecl[0m[0;33m 0x650f48c6d270[0m <[0;33mcol:19[0m, [0;33mcol:23[0m> [0;33mcol:23[0m used[0;1;36m b[0m [0;32m'int'[0m
+[0;34m  `-[0m[0;1;35mCompoundStmt[0m[0;33m 0x650f48c6d5a8[0m <[0;33mcol:26[0m, [0;33mline:6:1[0m>
+[0;34m    `-[0m[0;1;35mIfStmt[0m[0;33m 0x650f48c6d578[0m <[0;33mline:2:5[0m, [0;33mline:5:16[0m> has_else
+[0;34m      |-[0m[0;1;35mBinaryOperator[0m[0;33m 0x650f48c6d4c8[0m <[0;33mline:2:9[0m, [0;33mcol:13[0m> [0;32m'int'[0m[0;36m[0m[0;36m[0m '>'
+[0;34m      | |-[0m[0;1;35mImplicitCastExpr[0m[0;33m 0x650f48c6d498[0m <[0;33mcol:9[0m> [0;32m'int'[0m[0;36m[0m[0;36m[0m <[0;31mLValueToRValue[0m>
+[0;34m      | | `-[0m[0;1;35mDeclRefExpr[0m[0;33m 0x650f48c6d458[0m <[0;33mcol:9[0m> [0;32m'int'[0m[0;36m lvalue[0m[0;36m[0m [0;1;32mParmVar[0m[0;33m 0x650f48c6d1f0[0m[0;1;36m 'a'[0m [0;32m'int'[0m
+[0;34m      | `-[0m[0;1;35mImplicitCastExpr[0m[0;33m 0x650f48c6d4b0[0m <[0;33mcol:13[0m> [0;32m'int'[0m[0;36m[0m[0;36m[0m <[0;31mLValueToRValue[0m>
+[0;34m      |   `-[0m[0;1;35mDeclRefExpr[0m[0;33m 0x650f48c6d478[0m <[0;33mcol:13[0m> [0;32m'int'[0m[0;36m lvalue[0m[0;36m[0m [0;1;32mParmVar[0m[0;33m 0x650f48c6d270[0m[0;1;36m 'b'[0m [0;32m'int'[0m
+[0;34m      |-[0m[0;1;35mReturnStmt[0m[0;33m 0x650f48c6d520[0m <[0;33mline:3:9[0m, [0;33mcol:16[0m>
+[0;34m      | `-[0m[0;1;35mImplicitCastExpr[0m[0;33m 0x650f48c6d508[0m <[0;33mcol:16[0m> [0;32m'int'[0m[0;36m[0m[0;36m[0m <[0;31mLValueToRValue[0m>
+[0;34m      |   `-[0m[0;1;35mDeclRefExpr[0m[0;33m 0x650f48c6d4e8[0m <[0;33mcol:16[0m> [0;32m'int'[0m[0;36m lvalue[0m[0;36m[0m [0;1;32mParmVar[0m[0;33m 0x650f48c6d1f0[0m[0;1;36m 'a'[0m [0;32m'int'[0m
+[0;34m      `-[0m[0;1;35mReturnStmt[0m[0;33m 0x650f48c6d568[0m <[0;33mline:5:9[0m, [0;33mcol:16[0m>
+[0;34m        `-[0m[0;1;35mImplicitCastExpr[0m[0;33m 0x650f48c6d550[0m <[0;33mcol:16[0m> [0;32m'int'[0m[0;36m[0m[0;36m[0m <[0;31mLValueToRValue[0m>
+[0;34m          `-[0m[0;1;35mDeclRefExpr[0m[0;33m 0x650f48c6d530[0m <[0;33mcol:16[0m> [0;32m'int'[0m[0;36m lvalue[0m[0;36m[0m [0;1;32mParmVar[0m[0;33m 0x650f48c6d270[0m[0;1;36m 'b'[0m [0;32m'int'[0m
